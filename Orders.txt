@@ -1,0 +1,14 @@
+Order ID:817
+Date:2026-03-28 11:09:20
+- Fries(plates=4)
+Total:1200
+Time:37
+Partner:Rahul
+----------------
+Order ID:172
+Date:2026-03-28 11:09:33
+- Fries(plates=3)
+Total:900
+Time:14
+Partner:Amit
+----------------
